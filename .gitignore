@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.solution-cache/
+*.npz
+*.zip
+submission*.csv
+!/submission.csv
+vkmarco-*.tsv
+objects.csv
+sample_submission.csv
+catboost_info/
