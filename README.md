@@ -44,6 +44,6 @@ python solution.py --submission_file=submission.csv /path/to/competition.zip
 
 ## Материалы
 
-- [Финальный сабмишн](submission.csv).
+- [Финальный сабмишн](submission.csv)
 - [Ноутбук с графиками](ranking_experiments.ipynb)
 - [Решение](solution.py)
